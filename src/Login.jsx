@@ -36,6 +36,7 @@ export default function Login() {
           placeholder="メールアドレス"
           value={email}
           onChange={e => setEmail(e.target.value)}
+          autoComplete="email"
           required
         />
         <input
@@ -43,6 +44,7 @@ export default function Login() {
           placeholder="パスワード（6文字以上）"
           value={password}
           onChange={e => setPassword(e.target.value)}
+          autoComplete={isRegister ? 'new-password' : 'current-password'}
           minLength={6}
           required
         />
